@@ -1,14 +1,41 @@
-# CineVault
+﻿<p align="center"><img src="images/logo.png" width="128" alt="CineVault logo"></p>
 
-A beautiful offline movie player for Windows. Add your movies and CineVault turns them into a library with posters, descriptions and cast, all saved on your PC so it's still there when you're offline.
+<h1 align="center">CineVault</h1>
 
-## Download
+<p align="center">A beautiful offline movie player for Windows.</p>
 
-1. Open the [latest release](../../releases/latest).
-2. Download the file named `CineVault-Setup` followed by the version number.
-3. Open it and follow the steps.
+<p align="center"><a href="../../releases/latest"><b>Download the latest version</b></a></p>
 
-For 64-bit Windows 10 and 11. CineVault isn't code-signed yet, so Windows may say the publisher is unknown. Only download it from this page.
+![The CineVault library, with a featured movie and a Continue watching row](images/home.png)
+
+Add your movies and CineVault turns them into a library with posters, descriptions and cast, all saved on your PC so it's still there when you're offline.
+
+## Install
+
+For 64-bit Windows 10 and 11.
+
+1. Open the [latest release](../../releases/latest) and download the file named `CineVault-Setup` followed by the version number.
+2. Open the file you downloaded.
+3. If you see a blue **Windows protected your PC** box, click **More info**, then **Run anyway**.
+4. Follow the steps, then open CineVault and add your movies.
+
+**Why the blue box?** Windows shows it for apps that aren't code-signed, and CineVault isn't signed yet. Only click **Run anyway** if you downloaded the file from this page. Each release lists the installer's SHA-256 fingerprint if you want to check it.
+
+## Take a look
+
+**Every movie gets its own page**, in colors taken from its poster.
+
+![A movie page with its poster, description and cast](images/movie.png)
+
+**A clean player** with frosty glass controls and a soft glow around the picture.
+
+![The player with its glass control bar](images/player.png)
+
+**Watch stats** for each person's profile.
+
+![Watch stats with time watched, movies finished and a chart by day](images/stats.png)
+
+*The movies in these pictures are made up, with artwork drawn for this page.*
 
 ## What it does
 
