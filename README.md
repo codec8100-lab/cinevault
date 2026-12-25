@@ -1,14 +1,73 @@
-<p align="center"><img src="images/logo.png" width="128" alt="CineVault logo"></p>
+<h1 align="center"><img src="images/banner.png" alt="CineVault. Your movies, beautifully offline. For Windows and Android."></h1>
 
-<h1 align="center">CineVault</h1>
+<p align="center"><b>Turn your movie files into a library worth looking at.</b><br>Posters, descriptions and cast, saved on your device so they're there when you're offline.</p>
 
-<p align="center">A beautiful offline movie player for Windows and Android.</p>
+<h3 align="center"><a href="../../releases/latest">Download for Windows</a> &nbsp;&nbsp;·&nbsp;&nbsp; <a href="../../releases/tag/android-v1.0.0">Download for Android</a></h3>
 
-<p align="center"><a href="../../releases/latest"><b>Download for Windows</b></a> &nbsp;·&nbsp; <a href="../../releases/tag/android-v1.0.0"><b>Download for Android</b></a></p>
+<p align="center"><sub>Windows 10 and 11 (64-bit) · Android 8 and newer · No account, no ads</sub></p>
+
+<br>
+
+## On your phone
+
+![Three CineVault screens on Android: a featured movie, a movie page and the library](images/android.png)
+
+The same CineVault, made for touch. Every movie page takes its colors from the poster.
+
+![The Android player with glass controls, and the finished screen with its Watched stamp](images/android-player.png)
+
+Finish a movie and it gets its **Watched** stamp while your stats count up.
+
+<br>
+
+## On your PC
 
 ![The CineVault library, with a featured movie and a Continue watching row](images/home.png)
 
-Add your movies and CineVault turns them into a library with posters, descriptions and cast, all saved on your device so it's still there when you're offline.
+<table>
+<tr>
+<td width="50%"><img src="images/movie.png" alt="A movie page with its poster, description and cast"></td>
+<td width="50%"><img src="images/player.png" alt="The player with its glass control bar"></td>
+</tr>
+<tr>
+<td align="center"><b>A page for every movie</b><br>with its poster, story and cast</td>
+<td align="center"><b>A clean player</b><br>with a soft glow around the picture</td>
+</tr>
+</table>
+
+![Watch stats with time watched, movies finished and a chart by day](images/stats.png)
+
+<p align="center"><b>Watch stats</b> for each person's profile</p>
+
+<br>
+
+## What it does
+
+| | |
+|---|---|
+| **Plays your files** | MP4, MKV, AVI, MOV, WebM and more |
+| **Builds your library** | Finds posters, descriptions and cast when you're online |
+| **Finds subtitles** | When you're online |
+| **Plays on your TV** | Chromecast, Google TV and many smart TVs on the same network. On Android, your phone's hotspot works too |
+| **Knows who's watching** | Separate profiles and watch stats for everyone at home |
+| **Looks how you like** | Theme colors, picture and sound modes, ambient glow and living posters |
+
+<br>
+
+## Security
+
+![Built like a vault. A sealed box for new videos on Android, fakes turned away, never uploaded, secure links only, your TV only, no one watching](images/security.png)
+
+- **A sealed box (Android).** Before a new video joins your library, it's checked in a separate process that has no internet and can't reach your files, contacts or library.
+- **Fakes turned away.** CineVault checks what a file really is, not just its name. Playlists and scripts dressed up as movies are refused.
+- **Never uploaded.** Your videos only play on your device, or on your own TV when you choose it.
+- **Secure links only.** Posters, details and subtitles are downloaded over encrypted links, with size limits.
+- **Your TV only.** While you cast, only the TV you picked can get the movie, using a secret address made for that session.
+- **No one watching.** No account, no ads and no tracking.
+
+Tested with fake movie files, hidden scripts and break-in attempts before the Android release. No app can promise to be unbreakable, so still only open videos from places you trust.
+
+<br>
 
 ## Install
 
@@ -35,32 +94,8 @@ For Android 8 and newer.
 
 Android may warn you because CineVault isn't from the Play Store. Only install it if you downloaded it from this page.
 
-## Take a look
-
-**Every movie gets its own page**, in colors taken from its poster.
-
-![A movie page with its poster, description and cast](images/movie.png)
-
-**A clean player** with frosty glass controls and a soft glow around the picture.
-
-![The player with its glass control bar](images/player.png)
-
-**Watch stats** for each person's profile.
-
-![Watch stats with time watched, movies finished and a chart by day](images/stats.png)
-
-*The movies in these pictures are made up, with artwork drawn for this page.*
-
-## What it does
-
-- **Plays your files:** MP4, MKV, AVI, MOV, WebM and more
-- **Builds your library:** posters, descriptions and cast are found for you when you're online
-- **Finds subtitles** when you're online
-- **Plays on your TV:** Chromecast, Google TV, and many smart TVs on the same network. On Android, your phone's hotspot works too
-- **Profiles and watch stats** for everyone at home
-- **Make it yours:** theme colors, picture and sound modes, ambient glow and living posters
-
-## Keyboard shortcuts on Windows
+<details>
+<summary><b>Keyboard shortcuts on Windows</b></summary>
 
 | Key | What it does |
 |---|---|
@@ -71,6 +106,8 @@ Android may warn you because CineVault isn't from the Play Store. Only install i
 | T | Play on a TV |
 | P / A | Picture and sound modes |
 | ? | Show all shortcuts |
+
+</details>
 
 ## Privacy
 
@@ -83,3 +120,5 @@ Don't want names looked up? Before adding videos, open Settings and turn off **G
 Copyright (c) 2026 CineVault. All Rights Reserved.
 
 CineVault includes separate open source programs, such as FFmpeg and VLC, which keep their own licences. Each release comes with the details and links to their source code.
+
+<p align="center"><sub>The movies in these pictures are made up, with artwork drawn for this page.</sub></p>
