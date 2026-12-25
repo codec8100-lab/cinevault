@@ -2,7 +2,7 @@
 
 <p align="center"><b>Turn your movie files into a library worth looking at.</b><br>Posters, descriptions and cast, saved on your device so they're there when you're offline.</p>
 
-<h3 align="center"><a href="../../releases/latest">Download for Windows</a> &nbsp;&nbsp;·&nbsp;&nbsp; <a href="../../releases/tag/android-v1.0.0">Download for Android</a></h3>
+<h3 align="center"><a href="../../releases/latest">Download for Windows</a> &nbsp;&nbsp;·&nbsp;&nbsp; <a href="../../releases/tag/android-v1.1.0">Download for Android</a></h3>
 
 <p align="center"><sub>Windows 10 and 11 (64-bit) · Android 8 and newer · No account, no ads</sub></p>
 
@@ -50,6 +50,7 @@ Finish a movie and it gets its **Watched** stamp while your stats count up.
 | **Finds subtitles** | When you're online |
 | **Plays on your TV** | Chromecast, Google TV and many smart TVs on the same network. On Android, your phone's hotspot works too |
 | **Knows who's watching** | Separate profiles and watch stats for everyone at home |
+| **Keeps itself up to date** | A small banner tells you when a new version is out, and one button gets it |
 | **Looks how you like** | Theme colors, picture and sound modes, ambient glow and living posters |
 
 <br>
@@ -63,6 +64,7 @@ Finish a movie and it gets its **Watched** stamp while your stats count up.
 - **Never uploaded.** Your videos only play on your device, or on your own TV when you choose it.
 - **Secure links only.** Posters, details and subtitles are downloaded over encrypted links, with size limits.
 - **Your TV only.** While you cast, only the TV you picked can get the movie, using a secret address made for that session.
+- **Real updates only.** The app only installs updates signed with CineVault's own private key, which isn't kept online.
 - **No one watching.** No account, no ads and no tracking.
 
 Tested with fake movie files, hidden scripts and break-in attempts before the Android release. No app can promise to be unbreakable, so still only open videos from places you trust.
@@ -88,7 +90,7 @@ For 64-bit Windows 10 and 11.
 
 For Android 8 and newer.
 
-1. On your phone, open the [Android release](../../releases/tag/android-v1.0.0) and download the file ending in `.apk`.
+1. On your phone, open the [Android release](../../releases/tag/android-v1.1.0) and download the file ending in `.apk`.
 2. Open the file. If Android asks, allow your browser to install apps. You can turn that off again afterwards.
 3. Open CineVault and add your movies.
 
@@ -111,7 +113,7 @@ Android may warn you because CineVault isn't from the Play Store. Only install i
 
 ## Privacy
 
-Your videos stay on your device and are never uploaded, except to your own TV when you play on it. To find posters and details, CineVault takes a title from the file name of **every video you add, including home videos**, and looks it up online with the year. To find subtitles, it sends the movie's IMDb id, the file's size and a short fingerprint of the file. Trailers play from YouTube.
+Your videos stay on your device and are never uploaded, except to your own TV when you play on it. To find posters and details, CineVault takes a title from the file name of **every video you add, including home videos**, and looks it up online with the year. To find subtitles, it sends the movie's IMDb id, the file's size and a short fingerprint of the file. Trailers play from YouTube. To look for updates, it checks this page a few times a day and sends nothing about you or your movies. You can turn that off in Settings.
 
 Don't want names looked up? Before adding videos, open Settings and turn off **Get posters, cast and movie details**.
 
