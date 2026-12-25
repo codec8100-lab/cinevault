@@ -14,6 +14,8 @@ Add your movies and CineVault turns them into a library with posters, descriptio
 
 For 64-bit Windows 10 and 11.
 
+**This page is the only official place to download CineVault.** Copies from anywhere else may not be safe.
+
 1. Open the [latest release](../../releases/latest) and download the file named `CineVault-Setup` followed by the version number.
 2. Open the file you downloaded.
 3. If you see a blue **Windows protected your PC** box, click **More info**, then **Run anyway**.
