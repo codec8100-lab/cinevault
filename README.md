@@ -1,4 +1,4 @@
-﻿<p align="center"><img src="images/logo.png" width="128" alt="CineVault logo"></p>
+<p align="center"><img src="images/logo.png" width="128" alt="CineVault logo"></p>
 
 <h1 align="center">CineVault</h1>
 
@@ -60,7 +60,9 @@ For 64-bit Windows 10 and 11.
 
 ## Privacy
 
-Your movies stay on your PC. To find posters and subtitles, CineVault looks up a movie's title, year, IMDb id and, for subtitles, a short file fingerprint. Trailers play from YouTube.
+Your videos stay on your PC and are never uploaded. To find posters and details, CineVault takes a title from the file name of **every video you add, including home videos**, and looks it up online with the year. To find subtitles, it sends the movie's IMDb id, the file's size and a short fingerprint of the file. Trailers play from YouTube.
+
+Don't want names looked up? Before adding videos, open Settings and turn off **Get posters, cast and movie details**.
 
 ## Licence
 
